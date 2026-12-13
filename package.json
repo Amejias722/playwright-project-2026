@@ -1,0 +1,19 @@
+{
+  "name": "playwright-project-2026",
+  "version": "1.0.0",
+  "description": "Playwright end-to-end test project",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "codegen": "playwright codegen",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
